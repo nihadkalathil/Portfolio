@@ -20,8 +20,15 @@ const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: "Dart" },
       { name: "Flutter SDK" },
+      { name: "Flutter Web" },
+      { name: "Kotlin" },
+      { name: "Swift" },
       { name: "HTML" },
-      { name: "CSS" }
+      { name: "CSS" },
+      { name: "JavaScript (self-taught)" },
+      { name: "Material Design" },
+      { name: "Clean architecture" },
+      { name: "Reusable component design" }
     ]
   },
   {
@@ -39,6 +46,7 @@ const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: "REST APIs & JSON" },
       { name: "Token-based & OAuth authentication" },
+      { name: "Socket.IO" },
       { name: "WebSockets" },
       { name: "Deep linking" },
       { name: "Third-party API integration" }
